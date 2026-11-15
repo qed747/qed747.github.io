@@ -34,6 +34,21 @@ window.SOURCE_INDEX = [
     "primarySourceUrl": "https://www.justice.gov/opa/pr/mexican-cartel-leader-known-tony-montana-sentenced-armed-drug-trafficking-part-homeland"
   },
   {
+    "id": "sanctionsexpert-362-doj-announces-41-month-sentence-for-laundering-sinaloa-cartel-proceeds",
+    "date": "2026-11-13",
+    "agency": "DOJ",
+    "jurisdiction": "United States",
+    "actionType": "Sentencing",
+    "name": "DOJ Announces 41-Month Sentence for Laundering Sinaloa Cartel Proceeds",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "DOJ Announces 41-Month Sentence for Laundering Sinaloa Cartel Proceeds",
+    "sourceUrl": "https://www.justice.gov/usao-sdca/pr/money-launderer-sentenced-laundering-52-million-sinaloa-cartel-part-ongoing-homeland",
+    "tags": [],
+    "primarySourceUrl": "https://www.justice.gov/usao-sdca/pr/money-launderer-sentenced-laundering-52-million-sinaloa-cartel-part-ongoing-homeland"
+  },
+  {
     "id": "sanctionsexpert-357-ofac-and-state-designate-three-guatemalan-criminal-organizations",
     "date": "2026-11-13",
     "agency": "OFAC",
@@ -50,6 +65,21 @@ window.SOURCE_INDEX = [
       "U.S.: Counter Terrorism Sanctions"
     ],
     "primarySourceUrl": "https://ofac.treasury.gov/recent-actions/20261113"
+  },
+  {
+    "id": "sanctionsexpert-361-doj-announces-two-year-sentence-for-unlicensed-transfers-to-iran",
+    "date": "2026-11-12",
+    "agency": "DOJ",
+    "jurisdiction": "United States",
+    "actionType": "Sentencing",
+    "name": "DOJ Announces Two-Year Sentence for Unlicensed Transfers to Iran",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "DOJ Announces Two-Year Sentence for Unlicensed Transfers to Iran",
+    "sourceUrl": "https://www.justice.gov/usao-hi/pr/north-shore-man-sentenced-two-years-prison-sending-money-iran-violation-us-sanctions",
+    "tags": [],
+    "primarySourceUrl": "https://www.justice.gov/usao-hi/pr/north-shore-man-sentenced-two-years-prison-sending-money-iran-violation-us-sanctions"
   },
   {
     "id": "sanctionsexpert-354-doj-disrupts-north-korean-crypto-theft-infrastructure-and-announces-more-than-1-2-billion-in-seizure",
