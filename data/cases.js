@@ -1,5 +1,33 @@
 window.SANCTIONS_CASES = [
   {
+    "id": "doj-recent-2026-11-24-huawei",
+    "date": "2026-11-24",
+    "agency": "DOJ",
+    "name": "Huawei Technologies Co., Ltd. and three subsidiaries",
+    "countries": [
+      "China",
+      "Iran",
+      "United States"
+    ],
+    "productCategory": "financial_services",
+    "products": [
+      "Telecommunications services and U.S.-dollar clearing"
+    ],
+    "disclosure": "Not specified",
+    "posture": "Criminal jury conviction; sentencing pending",
+    "amountUsd": null,
+    "factors": [
+      "management_awareness"
+    ],
+    "summary": "A federal jury convicted Huawei and three subsidiaries in a case involving Iran sanctions evasion, bank and wire fraud, trade-secret theft and money laundering. DOJ described concealing Iran business through Skycom and misleading banks to obtain dollar clearing and credit. Financial penalties remain pending sentencing; no amount is inferred.",
+    "sourceTitle": "DOJ Huawei conviction release, November 24, 2026",
+    "sourceUrl": "https://www.justice.gov/usao-edny/pr/chinese-telecommunications-conglomerate-huawei-and-subsidiaries-convicted-sanctions",
+    "recordType": "Recent official DOJ overlay",
+    "codingStatus": "Official-source coded for model",
+    "civilCriminal": "Criminal",
+    "caseId": "18-CR-457 (S-4) (AMD)"
+  },
+  {
     "id": "doj-recent-2026-11-13-arash-einolghozati",
     "date": "2026-11-13",
     "agency": "DOJ",

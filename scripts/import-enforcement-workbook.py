@@ -28,6 +28,34 @@ AGENCY_NAMES = {
 }
 
 RECENT_OFFICIAL_OVERLAY = [
+{
+    "id": "doj-recent-2026-11-24-huawei",
+    "date": "2026-11-24",
+    "agency": "DOJ",
+    "name": "Huawei Technologies Co., Ltd. and three subsidiaries",
+    "countries": [
+        "China",
+        "Iran",
+        "United States"
+    ],
+    "productCategory": "financial_services",
+    "products": [
+        "Telecommunications services and U.S.-dollar clearing"
+    ],
+    "disclosure": "Not specified",
+    "posture": "Criminal jury conviction; sentencing pending",
+    "amountUsd": None,
+    "factors": [
+        "management_awareness"
+    ],
+    "summary": "A federal jury convicted Huawei and three subsidiaries in a case involving Iran sanctions evasion, bank and wire fraud, trade-secret theft and money laundering. DOJ described concealing Iran business through Skycom and misleading banks to obtain dollar clearing and credit. Financial penalties remain pending sentencing; no amount is inferred.",
+    "sourceTitle": "DOJ Huawei conviction release, November 24, 2026",
+    "sourceUrl": "https://www.justice.gov/usao-edny/pr/chinese-telecommunications-conglomerate-huawei-and-subsidiaries-convicted-sanctions",
+    "recordType": "Recent official DOJ overlay",
+    "codingStatus": "Official-source coded for model",
+    "civilCriminal": "Criminal",
+    "caseId": "18-CR-457 (S-4) (AMD)"
+},
     {
         "id": "doj-recent-2026-11-13-arash-einolghozati",
         "date": "2026-11-13",
@@ -963,9 +991,9 @@ def main():
             "source": "Recent official agency overlay",
             "scope": "Post-workbook BIS, DOJ, and State/DDTC export-control and sanctions matters checked against official releases",
             "indexedRecords": sheet_counts.get("Recent official overlay", 0),
-            "indexedPeriod": "Official feeds checked 2026-11-16",
+            "indexedPeriod": "Official feeds checked 2026-11-30",
             "status": "Loaded and normalized for Bayesian scoring",
-            "notes": "November 16 review completed BIS, OFAC, DOJ and Sanctions Expert ingestion and reviewed the indexed State/DDTC consent-agreement list. No additional official enforcement matter was identified for normalization.",
+            "notes": "November 30 review: BIS and OFAC ingestion succeeded; DOJ pagination returned HTTP 400, prior rows preserved and official listings reviewed directly. Huawei conviction verified and normalized. State/DDTC indexed consent agreements reviewed; direct portal limitations remain.",
             "sourceUrl": "https://www.bis.gov/enforcement/export-violations",
         },
         {
@@ -973,7 +1001,7 @@ def main():
             "source": "Official BIS export-violations index",
             "scope": "BIS export-violation documents, including recent orders and charging letters",
             "indexedRecords": 1127,
-            "indexedPeriod": "Official BIS index fetched 2026-11-16",
+            "indexedPeriod": "Official BIS index fetched 2026-11-30",
             "status": "Indexed; source rows loaded",
             "notes": "These official BIS rows are searchable in the historical explorer. Rows become part of Bayesian likelihoods after normalization into the full case schema.",
             "sourceUrl": "https://www.bis.gov/enforcement/export-violations",
@@ -983,7 +1011,7 @@ def main():
             "source": "Official OFAC civil-penalty index",
             "scope": "OFAC civil-penalty rows from official yearly enforcement pages",
             "indexedRecords": 1058,
-            "indexedPeriod": "Official OFAC pages fetched 2026-11-16",
+            "indexedPeriod": "Official OFAC pages fetched 2026-11-30",
             "status": "Indexed; source rows loaded",
             "notes": "These official OFAC rows are searchable but remain outside Bayesian likelihoods until fully normalized and factor-coded.",
             "sourceUrl": "https://ofac.treasury.gov/civil-penalties-and-enforcement-information",
@@ -992,8 +1020,8 @@ def main():
             "agency": "DOJ",
             "source": "Official DOJ NSD export-control/sanctions news",
             "scope": "DOJ NSD export-control and sanctions press releases",
-            "indexedRecords": 290,
-            "indexedPeriod": "Official DOJ pages fetched 2026-11-16",
+            "indexedRecords": 291,
+            "indexedPeriod": "Official DOJ pages fetched 2026-11-30",
             "status": "Indexed; source rows loaded",
             "notes": "These official DOJ rows are searchable but remain outside Bayesian likelihoods until fully normalized and factor-coded.",
             "sourceUrl": "https://www.justice.gov/nsd/export-control-news",
@@ -1002,8 +1030,8 @@ def main():
             "agency": "Multi-jurisdiction",
             "source": "Sanctions Expert feed",
             "scope": "U.S. and non-U.S. sanctions, export-control, AML, designation, guidance, and enforcement briefs",
-            "indexedRecords": 241,
-            "indexedPeriod": "Feed fetched 2026-11-16",
+            "indexedRecords": 291,
+            "indexedPeriod": "Feed fetched 2026-11-30",
             "status": "Third-party feed indexed; official-source review needed for model coding",
             "notes": "Feed items are searchable in the historical explorer and category search. They are not used for Bayesian likelihoods until verified against official sources and normalized into the full case schema.",
             "sourceUrl": "https://feed.sanctionsexpert.com/feed",
