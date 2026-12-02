@@ -34,9 +34,9 @@ window.SOURCE_COVERAGE = [
     "source": "Recent official agency overlay",
     "scope": "Post-workbook BIS, DOJ, and State/DDTC export-control and sanctions matters checked against official releases",
     "indexedRecords": 28,
-    "indexedPeriod": "Official feeds checked 2026-11-30",
+    "indexedPeriod": "Official feeds checked 2026-12-02",
     "status": "Loaded and normalized for Bayesian scoring",
-    "notes": "November 30 review: BIS and OFAC ingestion succeeded; DOJ pagination returned HTTP 400, prior rows preserved and official listings reviewed directly. Huawei conviction verified and normalized. State/DDTC indexed consent agreements reviewed; direct portal limitations remain.",
+    "notes": "December 2 review: BIS and OFAC ingestion succeeded; DOJ pagination returned 278 rows with one empty page; all prior rows preserved. Official NSD, broader DOJ and indexed State/DDTC releases reviewed; no additional high-confidence enforcement outcome verified. Direct DDTC portal limitations remain.",
     "sourceUrl": "https://www.bis.gov/enforcement/export-violations"
   },
   {
@@ -44,7 +44,7 @@ window.SOURCE_COVERAGE = [
     "source": "Official BIS export-violations index",
     "scope": "BIS export-violation documents, including recent orders and charging letters",
     "indexedRecords": 1127,
-    "indexedPeriod": "Official BIS index fetched 2026-11-30",
+    "indexedPeriod": "Official BIS index fetched 2026-12-02",
     "status": "Indexed; source rows loaded",
     "notes": "These official BIS rows are searchable in the historical explorer. Rows become part of Bayesian likelihoods after normalization into the full case schema.",
     "sourceUrl": "https://www.bis.gov/enforcement/export-violations"
@@ -54,7 +54,7 @@ window.SOURCE_COVERAGE = [
     "source": "Official OFAC civil-penalty index",
     "scope": "OFAC civil-penalty rows from official yearly enforcement pages",
     "indexedRecords": 1058,
-    "indexedPeriod": "Official OFAC pages fetched 2026-11-30",
+    "indexedPeriod": "Official OFAC pages fetched 2026-12-02",
     "status": "Indexed; source rows loaded",
     "notes": "These official OFAC rows are searchable but remain outside Bayesian likelihoods until fully normalized and factor-coded.",
     "sourceUrl": "https://ofac.treasury.gov/civil-penalties-and-enforcement-information"
@@ -63,8 +63,8 @@ window.SOURCE_COVERAGE = [
     "agency": "DOJ",
     "source": "Official DOJ NSD export-control/sanctions news",
     "scope": "DOJ NSD export-control and sanctions press releases",
-    "indexedRecords": 291,
-    "indexedPeriod": "Official DOJ listing reviewed 2026-11-30; pagination fetch failed",
+    "indexedRecords": 285,
+    "indexedPeriod": "Official DOJ pages fetched 2026-12-02",
     "status": "Indexed; source rows loaded",
     "notes": "These official DOJ rows are searchable but remain outside Bayesian likelihoods until fully normalized and factor-coded.",
     "sourceUrl": "https://www.justice.gov/nsd/export-control-news"
@@ -73,10 +73,10 @@ window.SOURCE_COVERAGE = [
     "agency": "Multi-jurisdiction",
     "source": "Sanctions Expert feed",
     "scope": "U.S. and non-U.S. sanctions, export-control, AML, designation, guidance, and enforcement briefs",
-    "indexedRecords": 291,
-    "indexedPeriod": "Feed fetched 2026-11-30",
+    "indexedRecords": 297,
+    "indexedPeriod": "Feed fetched 2026-12-02",
     "status": "Third-party feed indexed; official-source review needed for model coding",
     "notes": "Feed items are searchable in the historical explorer and category search. They are not used for Bayesian likelihoods until verified against official sources and normalized into the full case schema.",
-    "sourceUrl": "https://feed.sanctionsexpert.com/feed"
+    "sourceUrl": ""
   }
 ];
