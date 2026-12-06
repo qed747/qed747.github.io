@@ -1,5 +1,34 @@
 window.SANCTIONS_CASES = [
   {
+    "id": "doj-recent-2026-12-04-jean-robert-casimir",
+    "date": "2026-12-04",
+    "agency": "DOJ",
+    "name": "Jean Robert Casimir",
+    "countries": [
+      "United States",
+      "Haiti"
+    ],
+    "productCategory": "controlled_goods",
+    "products": [
+      "Rifles, pistols and shotguns"
+    ],
+    "disclosure": "Not specified",
+    "posture": "Criminal sentence: 48 months imprisonment; 3 years supervised release",
+    "amountUsd": null,
+    "factors": [
+      "management_awareness",
+      "no_license",
+      "us_origin"
+    ],
+    "summary": "DOJ reported a four-year sentence for conspiracy, smuggling and export-control violations. From August 2020 through December 2024, Casimir exported at least 140 firearms to Haiti without BIS licenses, using cargo boats and concealed packaging. The release reports no monetary penalty.",
+    "sourceTitle": "DOJ official release, 2026-12-04",
+    "sourceUrl": "https://www.justice.gov/usao-dc/pr/former-haitian-police-officer-sentenced-dc-four-years-trafficking-firearms-us-haiti",
+    "recordType": "Recent official DOJ overlay",
+    "codingStatus": "Official-source coded for model",
+    "civilCriminal": "Criminal",
+    "caseId": "25cr24"
+  },
+  {
     "id": "doj-recent-2026-11-24-huawei",
     "date": "2026-11-24",
     "agency": "DOJ",
@@ -26,6 +55,36 @@ window.SANCTIONS_CASES = [
     "codingStatus": "Official-source coded for model",
     "civilCriminal": "Criminal",
     "caseId": "18-CR-457 (S-4) (AMD)"
+  },
+  {
+    "id": "doj-recent-2026-11-24-alexander-suvorov",
+    "date": "2026-11-24",
+    "agency": "DOJ",
+    "name": "Alexander Suvorov",
+    "countries": [
+      "United States",
+      "Russia",
+      "Hong Kong"
+    ],
+    "productCategory": "encryption_electronics",
+    "products": [
+      "Dual-use electronic components"
+    ],
+    "disclosure": "Not specified",
+    "posture": "Criminal guilty plea; sentencing pending",
+    "amountUsd": null,
+    "factors": [
+      "management_awareness",
+      "transshipment",
+      "us_origin"
+    ],
+    "summary": "DOJ reported a guilty plea to conspiracy to violate ECRA. Between March 2022 and April 2023, Suvorov used Hong Kong front companies to conceal Russian end users and transship U.S. electronic components. Sentencing is scheduled for March 29, 2027; statutory maximum fines and procurement payments are not treated as penalties.",
+    "sourceTitle": "DOJ official release, 2026-11-24",
+    "sourceUrl": "https://www.justice.gov/opa/pr/russian-national-pleads-guilty-evading-economic-sanctions-russia",
+    "recordType": "Recent official DOJ overlay",
+    "codingStatus": "Official-source coded for model",
+    "civilCriminal": "Criminal",
+    "caseId": ""
   },
   {
     "id": "doj-recent-2026-11-13-arash-einolghozati",

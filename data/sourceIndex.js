@@ -1,5 +1,150 @@
 window.SOURCE_INDEX = [
   {
+    "id": "sanctionsexpert-435-doj-announces-four-year-sentence-for-firearms-smuggling-to-haiti",
+    "date": "2026-12-04",
+    "agency": "DOJ",
+    "jurisdiction": "United States",
+    "actionType": "Sentencing",
+    "name": "DOJ Announces Four-Year Sentence for Firearms Smuggling to Haiti",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "DOJ Announces Four-Year Sentence for Firearms Smuggling to Haiti",
+    "sourceUrl": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
+    "tags": [],
+    "primarySourceUrl": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security"
+  },
+  {
+    "id": "sanctionsexpert-437-eu-justice-ministers-discuss-extending-eppo-powers-to-sanctions-violations",
+    "date": "2026-12-04",
+    "agency": "EU Council",
+    "jurisdiction": "European Union",
+    "actionType": "Regulatory Development",
+    "name": "EU Justice Ministers Discuss Extending EPPO Powers to Sanctions Violations",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "EU Justice Ministers Discuss Extending EPPO Powers to Sanctions Violations",
+    "sourceUrl": "https://www.consilium.europa.eu/en/meetings/jha/2026/12/04/",
+    "tags": [
+      "Regulatory Developent"
+    ],
+    "primarySourceUrl": "https://www.consilium.europa.eu/en/meetings/jha/2026/12/04/"
+  },
+  {
+    "id": "official-index-2026-12-04-jean-robert-casimir",
+    "date": "2026-12-04",
+    "agency": "DOJ",
+    "name": "Jean Robert Casimir",
+    "countries": [
+      "United States",
+      "Haiti"
+    ],
+    "productCategory": "controlled_goods",
+    "products": [
+      "Rifles, pistols and shotguns"
+    ],
+    "disclosure": "Not specified",
+    "posture": "Criminal sentence: 48 months imprisonment; 3 years supervised release",
+    "amountUsd": null,
+    "factors": [
+      "management_awareness",
+      "no_license",
+      "us_origin"
+    ],
+    "summary": "DOJ reported a four-year sentence for conspiracy, smuggling and export-control violations. From August 2020 through December 2024, Casimir exported at least 140 firearms to Haiti without BIS licenses, using cargo boats and concealed packaging. The release reports no monetary penalty.",
+    "sourceTitle": "DOJ official release, 2026-12-04",
+    "sourceUrl": "https://www.justice.gov/usao-dc/pr/former-haitian-police-officer-sentenced-dc-four-years-trafficking-firearms-us-haiti",
+    "recordType": "Official agency source index",
+    "codingStatus": "Official-source coded for model",
+    "civilCriminal": "Criminal",
+    "caseId": "25cr24"
+  },
+  {
+    "id": "sanctionsexpert-438-bis-renews-nordwind-airlines-export-denial-order-for-one-year",
+    "date": "2026-12-03",
+    "agency": "BIS",
+    "jurisdiction": "United States",
+    "actionType": "Enforcement Action",
+    "name": "BIS Renews Nordwind Airlines’ Export Denial Order for One Year",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "BIS Renews Nordwind Airlines’ Export Denial Order for One Year",
+    "sourceUrl": "https://public-inspection.federalregister.gov/2026-24774.pdf#page=2",
+    "tags": [],
+    "primarySourceUrl": "https://public-inspection.federalregister.gov/2026-24774.pdf#page=2"
+  },
+  {
+    "id": "sanctionsexpert-428-european-commission-clarifies-insurance-payouts-for-damage-caused-by-sanctioned-vessels",
+    "date": "2026-12-02",
+    "agency": "EU Commission",
+    "jurisdiction": "European Union",
+    "actionType": "FAQ Update",
+    "name": "European Commission Clarifies Insurance Payouts for Damage Caused by Sanctioned Vessels",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "European Commission Clarifies Insurance Payouts for Damage Caused by Sanctioned Vessels",
+    "sourceUrl": "https://finance.ec.europa.eu/document/download/2d053de7-f179-4814-bfaf-b8686fffd8f1_en?filename=faqs-sanctions-russia-targeted-vessels_en.pdf",
+    "tags": [
+      "EU Commision",
+      "EU: Russia (Sectoral)"
+    ],
+    "primarySourceUrl": "https://finance.ec.europa.eu/document/download/2d053de7-f179-4814-bfaf-b8686fffd8f1_en?filename=faqs-sanctions-russia-targeted-vessels_en.pdf"
+  },
+  {
+    "id": "sanctionsexpert-426-fincen-proposes-correspondent-banking-restrictions-on-united-bank-limited-s-uae-branches",
+    "date": "2026-12-02",
+    "agency": "FinCEN",
+    "jurisdiction": "United States",
+    "actionType": "Regulatory Development",
+    "name": "FinCEN Proposes Correspondent Banking Restrictions on United Bank Limited’s UAE Branches",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "FinCEN Proposes Correspondent Banking Restrictions on United Bank Limited’s UAE Branches",
+    "sourceUrl": "https://www.fincen.gov/sites/default/files/100/United-Bank-Ltd-NPRM.pdf",
+    "tags": [
+      "Regulatory Developent"
+    ],
+    "primarySourceUrl": "https://www.fincen.gov/sites/default/files/100/United-Bank-Ltd-NPRM.pdf"
+  },
+  {
+    "id": "sanctionsexpert-425-ofac-sanctions-uae-based-bank-employee-for-facilitating-iranian-sanctions-evasion",
+    "date": "2026-12-02",
+    "agency": "OFAC",
+    "jurisdiction": "United States",
+    "actionType": "Designation",
+    "name": "OFAC Sanctions UAE-Based Bank Employee for Facilitating Iranian Sanctions Evasion",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "OFAC Sanctions UAE-Based Bank Employee for Facilitating Iranian Sanctions Evasion",
+    "sourceUrl": "https://ofac.treasury.gov/recent-actions/20261202",
+    "tags": [
+      "U.S.: Iran Sanctions"
+    ],
+    "primarySourceUrl": "https://ofac.treasury.gov/recent-actions/20261202"
+  },
+  {
+    "id": "sanctionsexpert-427-uk-sanctions-16-entities-and-one-individual-over-russian-military-technology-and-finance",
+    "date": "2026-12-02",
+    "agency": "OFSI",
+    "jurisdiction": "United Kingdom",
+    "actionType": "Designation",
+    "name": "UK Sanctions 16 Entities and One Individual Over Russian Military Technology and Finance",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "UK Sanctions 16 Entities and One Individual Over Russian Military Technology and Finance",
+    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf",
+    "tags": [
+      "UK: Russia"
+    ],
+    "primarySourceUrl": "https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf"
+  },
+  {
     "id": "sanctionsexpert-423-bis-publishes-final-determination-prohibiting-specified-retn-icts-transactions",
     "date": "2026-12-01",
     "agency": "BIS",
@@ -46,6 +191,47 @@ window.SOURCE_INDEX = [
       "EU: Human rights"
     ],
     "primarySourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/human-rights-council-renews-eu-sanctions-regime-for-five-years/"
+  },
+  {
+    "id": "sanctionsexpert-436-bis-renews-s7-airlines-export-denial-order-for-one-year",
+    "date": "2026-12-01",
+    "agency": "BIS",
+    "jurisdiction": "United States",
+    "actionType": "Enforcement Action",
+    "name": "BIS Renews S7 Airlines’ Export Denial Order for One Year",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "BIS Renews S7 Airlines’ Export Denial Order for One Year",
+    "sourceUrl": "https://public-inspection.federalregister.gov/2026-24588.pdf",
+    "tags": [],
+    "primarySourceUrl": "https://public-inspection.federalregister.gov/2026-24588.pdf"
+  },
+  {
+    "id": "sanctionsexpert-429-doj-announces-material-support-charges-over-stolen-vehicles-allegedly-supplied-to-cjng",
+    "date": "2026-12-01",
+    "agency": "DOJ",
+    "jurisdiction": "United States",
+    "actionType": "Enforcement Action",
+    "name": "DOJ Announces Material-Support Charges Over Stolen Vehicles Allegedly Supplied to CJNG",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "DOJ Announces Material-Support Charges Over Stolen Vehicles Allegedly Supplied to CJNG",
+    "sourceUrl": "https://www.justice.gov/usao-wdtx/pr/florida-man-indicted-el-paso-providing-material-support-designated-foreign-terrorist",
+    "tags": [],
+    "primarySourceUrl": "https://www.justice.gov/usao-wdtx/pr/florida-man-indicted-el-paso-providing-material-support-designated-foreign-terrorist"
+  },
+  {
+    "id": "bis-index-e3062",
+    "date": "2026-12-01",
+    "agency": "BIS",
+    "name": "Siberian Airlines d/b/a S7 Airlines",
+    "amountUsd": null,
+    "recordType": "BIS export-violation document",
+    "codingStatus": "Indexed; not yet factor-coded",
+    "sourceTitle": "BIS Export Violation E3062",
+    "sourceUrl": "https://www.bis.gov/media/documents/siberian-airlines-tdo-renewal-12-1-2026.pdf"
   },
   {
     "id": "sanctionsexpert-419-mofcom-announces-export-controls-on-legged-robots-and-related-items",
@@ -95,6 +281,21 @@ window.SOURCE_INDEX = [
     "primarySourceUrl": "https://www.gov.uk/government/speeches/this-resolution-provides-a-powerful-package-of-measures-to-support-somalia-and-the-wider-region-in-their-fight-against-al-shabaab-uk-explanation-of-vo"
   },
   {
+    "id": "sanctionsexpert-432-president-continues-human-rights-and-global-illicit-drug-trade-national-emergencies",
+    "date": "2026-11-30",
+    "agency": "The White House",
+    "jurisdiction": "United States",
+    "actionType": "Notice",
+    "name": "President Continues Human Rights and Global Illicit Drug Trade National Emergencies",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "President Continues Human Rights and Global Illicit Drug Trade National Emergencies",
+    "sourceUrl": "https://public-inspection.federalregister.gov/2026-24614.pdf#page=2",
+    "tags": [],
+    "primarySourceUrl": "https://public-inspection.federalregister.gov/2026-24614.pdf#page=2"
+  },
+  {
     "id": "sanctionsexpert-417-australia-sanctions-two-individuals-over-irgc-linked-antisemitic-arson-attacks",
     "date": "2026-11-27",
     "agency": "DFAT",
@@ -141,6 +342,21 @@ window.SOURCE_INDEX = [
       "EU: Russia (Sectoral)"
     ],
     "primarySourceUrl": "https://finance.ec.europa.eu/document/download/c7265161-3d9c-42e2-a928-e5b38c02bb92_en?filename=faqs-sanctions-russia-assets-freezes_en.pdf"
+  },
+  {
+    "id": "sanctionsexpert-430-france-asset-freeze-order-concerning-mahmut-yilmaz-requires-primary-verification",
+    "date": "2026-11-27",
+    "agency": "DGT",
+    "jurisdiction": "France",
+    "actionType": "Designation",
+    "name": "France Orders Six-Month Asset Freeze on Mahmut Yilmaz",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "France Orders Six-Month Asset Freeze on Mahmut Yilmaz",
+    "sourceUrl": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160149?datePubli=19/08/2026",
+    "tags": [],
+    "primarySourceUrl": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160149?datePubli=19/08/2026"
   },
   {
     "id": "sanctionsexpert-412-uk-adds-aegean-tanker-to-libya-shipping-sanctions",
@@ -364,6 +580,36 @@ window.SOURCE_INDEX = [
       "UK: Global human rights"
     ],
     "primarySourceUrl": "https://assets.publishing.service.gov.uk/media/6b056053aa643aef2ee3b577/Sanctions_Notice__Yemen__24_November_2026.pdf"
+  },
+  {
+    "id": "official-index-2026-11-24-alexander-suvorov",
+    "date": "2026-11-24",
+    "agency": "DOJ",
+    "name": "Alexander Suvorov",
+    "countries": [
+      "United States",
+      "Russia",
+      "Hong Kong"
+    ],
+    "productCategory": "encryption_electronics",
+    "products": [
+      "Dual-use electronic components"
+    ],
+    "disclosure": "Not specified",
+    "posture": "Criminal guilty plea; sentencing pending",
+    "amountUsd": null,
+    "factors": [
+      "management_awareness",
+      "transshipment",
+      "us_origin"
+    ],
+    "summary": "DOJ reported a guilty plea to conspiracy to violate ECRA. Between March 2022 and April 2023, Suvorov used Hong Kong front companies to conceal Russian end users and transship U.S. electronic components. Sentencing is scheduled for March 29, 2027; statutory maximum fines and procurement payments are not treated as penalties.",
+    "sourceTitle": "DOJ official release, 2026-11-24",
+    "sourceUrl": "https://www.justice.gov/opa/pr/russian-national-pleads-guilty-evading-economic-sanctions-russia",
+    "recordType": "Official agency source index",
+    "codingStatus": "Official-source coded for model",
+    "civilCriminal": "Criminal",
+    "caseId": ""
   },
   {
     "id": "sanctionsexpert-409-bis-adds-seven-southeast-asian-entities-over-advanced-computing-diversion-risk",
@@ -591,6 +837,36 @@ window.SOURCE_INDEX = [
       "UK: Russia"
     ],
     "primarySourceUrl": "https://assets.publishing.service.gov.uk/media/6b00141ce715e1cb9d5d5070/Sanctions_Notice__Russia__20_November_2026.pdf"
+  },
+  {
+    "id": "sanctionsexpert-433-president-determines-syria-eligible-to-receive-military-assistance-and-defense-articles",
+    "date": "2026-11-20",
+    "agency": "The White House",
+    "jurisdiction": "United States",
+    "actionType": "Notice",
+    "name": "President Determines Syria Eligible to Receive Military Assistance and Defense Articles",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "President Determines Syria Eligible to Receive Military Assistance and Defense Articles",
+    "sourceUrl": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
+    "tags": [],
+    "primarySourceUrl": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles"
+  },
+  {
+    "id": "sanctionsexpert-434-president-sets-fy2027-trafficking-related-foreign-assistance-restrictions-and-waivers",
+    "date": "2026-11-20",
+    "agency": "The White House",
+    "jurisdiction": "United States",
+    "actionType": "Notice",
+    "name": "President Sets FY2027 Trafficking-Related Foreign Assistance Restrictions and Waivers",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "President Sets FY2027 Trafficking-Related Foreign Assistance Restrictions and Waivers",
+    "sourceUrl": "https://public-inspection.federalregister.gov/2026-24498.pdf#page=1",
+    "tags": [],
+    "primarySourceUrl": "https://public-inspection.federalregister.gov/2026-24498.pdf#page=1"
   },
   {
     "id": "sanctionsexpert-390-doj-charges-georgia-man-with-international-money-laundering-and-evidence-destruction-tied-to-isis",

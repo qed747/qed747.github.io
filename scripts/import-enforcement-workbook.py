@@ -28,6 +28,9 @@ AGENCY_NAMES = {
 }
 
 RECENT_OFFICIAL_OVERLAY = [
+{'id': 'doj-recent-2026-12-04-jean-robert-casimir', 'date': '2026-12-04', 'agency': 'DOJ', 'name': 'Jean Robert Casimir', 'countries': ['United States', 'Haiti'], 'productCategory': 'controlled_goods', 'products': ['Rifles, pistols and shotguns'], 'disclosure': 'Not specified', 'posture': 'Criminal sentence: 48 months imprisonment; 3 years supervised release', 'amountUsd': None, 'factors': ['management_awareness', 'no_license', 'us_origin'], 'summary': 'DOJ reported a four-year sentence for conspiracy, smuggling and export-control violations. From August 2020 through December 2024, Casimir exported at least 140 firearms to Haiti without BIS licenses, using cargo boats and concealed packaging. The release reports no monetary penalty.', 'sourceTitle': 'DOJ official release, 2026-12-04', 'sourceUrl': 'https://www.justice.gov/usao-dc/pr/former-haitian-police-officer-sentenced-dc-four-years-trafficking-firearms-us-haiti', 'recordType': 'Recent official DOJ overlay', 'codingStatus': 'Official-source coded for model', 'civilCriminal': 'Criminal', 'caseId': '25cr24'},
+{'id': 'doj-recent-2026-11-24-alexander-suvorov', 'date': '2026-11-24', 'agency': 'DOJ', 'name': 'Alexander Suvorov', 'countries': ['United States', 'Russia', 'Hong Kong'], 'productCategory': 'encryption_electronics', 'products': ['Dual-use electronic components'], 'disclosure': 'Not specified', 'posture': 'Criminal guilty plea; sentencing pending', 'amountUsd': None, 'factors': ['management_awareness', 'transshipment', 'us_origin'], 'summary': 'DOJ reported a guilty plea to conspiracy to violate ECRA. Between March 2022 and April 2023, Suvorov used Hong Kong front companies to conceal Russian end users and transship U.S. electronic components. Sentencing is scheduled for March 29, 2027; statutory maximum fines and procurement payments are not treated as penalties.', 'sourceTitle': 'DOJ official release, 2026-11-24', 'sourceUrl': 'https://www.justice.gov/opa/pr/russian-national-pleads-guilty-evading-economic-sanctions-russia', 'recordType': 'Recent official DOJ overlay', 'codingStatus': 'Official-source coded for model', 'civilCriminal': 'Criminal', 'caseId': ''},
+
 {
     "id": "doj-recent-2026-11-24-huawei",
     "date": "2026-11-24",
@@ -991,7 +994,7 @@ def main():
             "source": "Recent official agency overlay",
             "scope": "Post-workbook BIS, DOJ, and State/DDTC export-control and sanctions matters checked against official releases",
             "indexedRecords": sheet_counts.get("Recent official overlay", 0),
-            "indexedPeriod": "Official feeds checked 2026-12-02",
+            "indexedPeriod": "Official feeds checked 2026-12-06",
             "status": "Loaded and normalized for Bayesian scoring",
             "notes": "November 30 review: BIS and OFAC ingestion succeeded; DOJ pagination returned HTTP 400, prior rows preserved and official listings reviewed directly. Huawei conviction verified and normalized. State/DDTC indexed consent agreements reviewed; direct portal limitations remain.",
             "sourceUrl": "https://www.bis.gov/enforcement/export-violations",
@@ -1001,7 +1004,7 @@ def main():
             "source": "Official BIS export-violations index",
             "scope": "BIS export-violation documents, including recent orders and charging letters",
             "indexedRecords": 1127,
-            "indexedPeriod": "Official BIS index fetched 2026-12-02",
+            "indexedPeriod": "Official BIS index fetched 2026-12-06",
             "status": "Indexed; source rows loaded",
             "notes": "These official BIS rows are searchable in the historical explorer. Rows become part of Bayesian likelihoods after normalization into the full case schema.",
             "sourceUrl": "https://www.bis.gov/enforcement/export-violations",
@@ -1011,7 +1014,7 @@ def main():
             "source": "Official OFAC civil-penalty index",
             "scope": "OFAC civil-penalty rows from official yearly enforcement pages",
             "indexedRecords": 1058,
-            "indexedPeriod": "Official OFAC pages fetched 2026-12-02",
+            "indexedPeriod": "Official OFAC pages fetched 2026-12-06",
             "status": "Indexed; source rows loaded",
             "notes": "These official OFAC rows are searchable but remain outside Bayesian likelihoods until fully normalized and factor-coded.",
             "sourceUrl": "https://ofac.treasury.gov/civil-penalties-and-enforcement-information",
@@ -1021,7 +1024,7 @@ def main():
             "source": "Official DOJ NSD export-control/sanctions news",
             "scope": "DOJ NSD export-control and sanctions press releases",
             "indexedRecords": 291,
-            "indexedPeriod": "Official DOJ pages fetched 2026-12-02",
+            "indexedPeriod": "Official DOJ pages fetched 2026-12-06",
             "status": "Indexed; source rows loaded",
             "notes": "These official DOJ rows are searchable but remain outside Bayesian likelihoods until fully normalized and factor-coded.",
             "sourceUrl": "https://www.justice.gov/nsd/export-control-news",
@@ -1031,7 +1034,7 @@ def main():
             "source": "Sanctions Expert feed",
             "scope": "U.S. and non-U.S. sanctions, export-control, AML, designation, guidance, and enforcement briefs",
             "indexedRecords": 291,
-            "indexedPeriod": "Feed fetched 2026-12-02",
+            "indexedPeriod": "Feed fetched 2026-12-06",
             "status": "Third-party feed indexed; official-source review needed for model coding",
             "notes": "Feed items are searchable in the historical explorer and category search. They are not used for Bayesian likelihoods until verified against official sources and normalized into the full case schema.",
             "sourceUrl": "https://feed.sanctionsexpert.com/feed",
