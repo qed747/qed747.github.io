@@ -996,7 +996,7 @@ def main():
             "indexedRecords": sheet_counts.get("Recent official overlay", 0),
             "indexedPeriod": "Official feeds checked 2026-12-07",
             "status": "Loaded and normalized for Bayesian scoring",
-            "notes": "November 30 review: BIS and OFAC ingestion succeeded; DOJ pagination returned HTTP 400, prior rows preserved and official listings reviewed directly. Huawei conviction verified and normalized. State/DDTC indexed consent agreements reviewed; direct portal limitations remain.",
+            "notes": "December 7 review: all four ingesters completed. No new normalized matter or feed IDs. Nordwind TDO renewal verified and indexed only. DDTC direct portal loading shell; indexed official consent list reviewed.",
             "sourceUrl": "https://www.bis.gov/enforcement/export-violations",
         },
         {
