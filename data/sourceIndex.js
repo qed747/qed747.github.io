@@ -76,6 +76,18 @@ window.SOURCE_INDEX = [
     "primarySourceUrl": "https://public-inspection.federalregister.gov/2026-24774.pdf#page=2"
   },
   {
+    "id": "official-index-2026-12-03-nordwind-tdo",
+    "date": "2026-12-03",
+    "agency": "BIS",
+    "name": "Nordwind Airlines",
+    "amountUsd": null,
+    "recordType": "Official agency source index",
+    "codingStatus": "Indexed; not yet factor-coded",
+    "sourceTitle": "BIS order renewing temporary denial of export privileges, December 3, 2026; FR 2026-24774",
+    "sourceUrl": "https://public-inspection.federalregister.gov/2026-24774.pdf",
+    "summary": "BIS renewed the Nordwind Airlines temporary denial order for one year, effective immediately, based on repeated ongoing apparent EAR violations. Published December 7, 2026. Official-source index only; not normalized for Bayesian scoring."
+  },
+  {
     "id": "sanctionsexpert-428-european-commission-clarifies-insurance-payouts-for-damage-caused-by-sanctioned-vessels",
     "date": "2026-12-02",
     "agency": "EU Commission",
@@ -160,6 +172,21 @@ window.SOURCE_INDEX = [
     "primarySourceUrl": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc"
   },
   {
+    "id": "sanctionsexpert-436-bis-renews-s7-airlines-export-denial-order-for-one-year",
+    "date": "2026-12-01",
+    "agency": "BIS",
+    "jurisdiction": "United States",
+    "actionType": "Enforcement Action",
+    "name": "BIS Renews S7 Airlines’ Export Denial Order for One Year",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "BIS Renews S7 Airlines’ Export Denial Order for One Year",
+    "sourceUrl": "https://public-inspection.federalregister.gov/2026-24588.pdf",
+    "tags": [],
+    "primarySourceUrl": "https://public-inspection.federalregister.gov/2026-24588.pdf"
+  },
+  {
     "id": "sanctionsexpert-424-canada-announces-sanctions-on-41-entities-and-one-individual-supporting-russia-s-missile-program",
     "date": "2026-12-01",
     "agency": "Canada Global Affairs",
@@ -173,6 +200,21 @@ window.SOURCE_INDEX = [
     "sourceUrl": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html",
     "tags": [],
     "primarySourceUrl": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html"
+  },
+  {
+    "id": "sanctionsexpert-429-doj-announces-material-support-charges-over-stolen-vehicles-allegedly-supplied-to-cjng",
+    "date": "2026-12-01",
+    "agency": "DOJ",
+    "jurisdiction": "United States",
+    "actionType": "Enforcement Action",
+    "name": "DOJ Announces Material-Support Charges Over Stolen Vehicles Allegedly Supplied to CJNG",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "DOJ Announces Material-Support Charges Over Stolen Vehicles Allegedly Supplied to CJNG",
+    "sourceUrl": "https://www.justice.gov/usao-wdtx/pr/florida-man-indicted-el-paso-providing-material-support-designated-foreign-terrorist",
+    "tags": [],
+    "primarySourceUrl": "https://www.justice.gov/usao-wdtx/pr/florida-man-indicted-el-paso-providing-material-support-designated-foreign-terrorist"
   },
   {
     "id": "sanctionsexpert-422-eu-council-renews-global-human-rights-sanctions-framework-until-december-2031",
@@ -191,36 +233,6 @@ window.SOURCE_INDEX = [
       "EU: Human rights"
     ],
     "primarySourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/human-rights-council-renews-eu-sanctions-regime-for-five-years/"
-  },
-  {
-    "id": "sanctionsexpert-436-bis-renews-s7-airlines-export-denial-order-for-one-year",
-    "date": "2026-12-01",
-    "agency": "BIS",
-    "jurisdiction": "United States",
-    "actionType": "Enforcement Action",
-    "name": "BIS Renews S7 Airlines’ Export Denial Order for One Year",
-    "amountUsd": null,
-    "recordType": "Sanctions Expert feed brief",
-    "codingStatus": "Third-party feed index; official-source review needed",
-    "sourceTitle": "BIS Renews S7 Airlines’ Export Denial Order for One Year",
-    "sourceUrl": "https://public-inspection.federalregister.gov/2026-24588.pdf",
-    "tags": [],
-    "primarySourceUrl": "https://public-inspection.federalregister.gov/2026-24588.pdf"
-  },
-  {
-    "id": "sanctionsexpert-429-doj-announces-material-support-charges-over-stolen-vehicles-allegedly-supplied-to-cjng",
-    "date": "2026-12-01",
-    "agency": "DOJ",
-    "jurisdiction": "United States",
-    "actionType": "Enforcement Action",
-    "name": "DOJ Announces Material-Support Charges Over Stolen Vehicles Allegedly Supplied to CJNG",
-    "amountUsd": null,
-    "recordType": "Sanctions Expert feed brief",
-    "codingStatus": "Third-party feed index; official-source review needed",
-    "sourceTitle": "DOJ Announces Material-Support Charges Over Stolen Vehicles Allegedly Supplied to CJNG",
-    "sourceUrl": "https://www.justice.gov/usao-wdtx/pr/florida-man-indicted-el-paso-providing-material-support-designated-foreign-terrorist",
-    "tags": [],
-    "primarySourceUrl": "https://www.justice.gov/usao-wdtx/pr/florida-man-indicted-el-paso-providing-material-support-designated-foreign-terrorist"
   },
   {
     "id": "bis-index-e3062",
@@ -247,6 +259,21 @@ window.SOURCE_INDEX = [
     "sourceUrl": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
     "tags": [],
     "primarySourceUrl": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+  },
+  {
+    "id": "sanctionsexpert-432-president-continues-human-rights-and-global-illicit-drug-trade-national-emergencies",
+    "date": "2026-11-30",
+    "agency": "The White House",
+    "jurisdiction": "United States",
+    "actionType": "Notice",
+    "name": "President Continues Human Rights and Global Illicit Drug Trade National Emergencies",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "President Continues Human Rights and Global Illicit Drug Trade National Emergencies",
+    "sourceUrl": "https://public-inspection.federalregister.gov/2026-24614.pdf#page=2",
+    "tags": [],
+    "primarySourceUrl": "https://public-inspection.federalregister.gov/2026-24614.pdf#page=2"
   },
   {
     "id": "sanctionsexpert-421-u-s-agencies-issue-china-business-advisory-on-sanctions-and-export-control-compliance-risks",
@@ -279,21 +306,6 @@ window.SOURCE_INDEX = [
       "Regulatory Developent"
     ],
     "primarySourceUrl": "https://www.gov.uk/government/speeches/this-resolution-provides-a-powerful-package-of-measures-to-support-somalia-and-the-wider-region-in-their-fight-against-al-shabaab-uk-explanation-of-vo"
-  },
-  {
-    "id": "sanctionsexpert-432-president-continues-human-rights-and-global-illicit-drug-trade-national-emergencies",
-    "date": "2026-11-30",
-    "agency": "The White House",
-    "jurisdiction": "United States",
-    "actionType": "Notice",
-    "name": "President Continues Human Rights and Global Illicit Drug Trade National Emergencies",
-    "amountUsd": null,
-    "recordType": "Sanctions Expert feed brief",
-    "codingStatus": "Third-party feed index; official-source review needed",
-    "sourceTitle": "President Continues Human Rights and Global Illicit Drug Trade National Emergencies",
-    "sourceUrl": "https://public-inspection.federalregister.gov/2026-24614.pdf#page=2",
-    "tags": [],
-    "primarySourceUrl": "https://public-inspection.federalregister.gov/2026-24614.pdf#page=2"
   },
   {
     "id": "sanctionsexpert-417-australia-sanctions-two-individuals-over-irgc-linked-antisemitic-arson-attacks",
@@ -421,6 +433,36 @@ window.SOURCE_INDEX = [
     "sourceUrl": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59a.pdf",
     "tags": [],
     "primarySourceUrl": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59a.pdf"
+  },
+  {
+    "id": "official-index-2026-11-24-alexander-suvorov",
+    "date": "2026-11-24",
+    "agency": "DOJ",
+    "name": "Alexander Suvorov",
+    "countries": [
+      "United States",
+      "Russia",
+      "Hong Kong"
+    ],
+    "productCategory": "encryption_electronics",
+    "products": [
+      "Dual-use electronic components"
+    ],
+    "disclosure": "Not specified",
+    "posture": "Criminal guilty plea; sentencing pending",
+    "amountUsd": null,
+    "factors": [
+      "management_awareness",
+      "transshipment",
+      "us_origin"
+    ],
+    "summary": "DOJ reported a guilty plea to conspiracy to violate ECRA. Between March 2022 and April 2023, Suvorov used Hong Kong front companies to conceal Russian end users and transship U.S. electronic components. Sentencing is scheduled for March 29, 2027; statutory maximum fines and procurement payments are not treated as penalties.",
+    "sourceTitle": "DOJ official release, 2026-11-24",
+    "sourceUrl": "https://www.justice.gov/opa/pr/russian-national-pleads-guilty-evading-economic-sanctions-russia",
+    "recordType": "Official agency source index",
+    "codingStatus": "Official-source coded for model",
+    "civilCriminal": "Criminal",
+    "caseId": ""
   },
   {
     "id": "sanctionsexpert-410-bis-charges-everspin-with-42-export-violations-involving-russia-and-chinese-entity-list-companies",
@@ -580,36 +622,6 @@ window.SOURCE_INDEX = [
       "UK: Global human rights"
     ],
     "primarySourceUrl": "https://assets.publishing.service.gov.uk/media/6b056053aa643aef2ee3b577/Sanctions_Notice__Yemen__24_November_2026.pdf"
-  },
-  {
-    "id": "official-index-2026-11-24-alexander-suvorov",
-    "date": "2026-11-24",
-    "agency": "DOJ",
-    "name": "Alexander Suvorov",
-    "countries": [
-      "United States",
-      "Russia",
-      "Hong Kong"
-    ],
-    "productCategory": "encryption_electronics",
-    "products": [
-      "Dual-use electronic components"
-    ],
-    "disclosure": "Not specified",
-    "posture": "Criminal guilty plea; sentencing pending",
-    "amountUsd": null,
-    "factors": [
-      "management_awareness",
-      "transshipment",
-      "us_origin"
-    ],
-    "summary": "DOJ reported a guilty plea to conspiracy to violate ECRA. Between March 2022 and April 2023, Suvorov used Hong Kong front companies to conceal Russian end users and transship U.S. electronic components. Sentencing is scheduled for March 29, 2027; statutory maximum fines and procurement payments are not treated as penalties.",
-    "sourceTitle": "DOJ official release, 2026-11-24",
-    "sourceUrl": "https://www.justice.gov/opa/pr/russian-national-pleads-guilty-evading-economic-sanctions-russia",
-    "recordType": "Official agency source index",
-    "codingStatus": "Official-source coded for model",
-    "civilCriminal": "Criminal",
-    "caseId": ""
   },
   {
     "id": "sanctionsexpert-409-bis-adds-seven-southeast-asian-entities-over-advanced-computing-diversion-risk",
@@ -822,23 +834,6 @@ window.SOURCE_INDEX = [
     "primarySourceUrl": "https://ofac.treasury.gov/recent-actions/20261120"
   },
   {
-    "id": "sanctionsexpert-389-uk-revokes-lng-soars-shipping-sanctions-specification",
-    "date": "2026-11-20",
-    "agency": "OFSI",
-    "jurisdiction": "United Kingdom",
-    "actionType": "Removal",
-    "name": "UK Revokes LNG SOARS Shipping Sanctions Specification",
-    "amountUsd": null,
-    "recordType": "Sanctions Expert feed brief",
-    "codingStatus": "Third-party feed index; official-source review needed",
-    "sourceTitle": "UK Revokes LNG SOARS Shipping Sanctions Specification",
-    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b00141ce715e1cb9d5d5070/Sanctions_Notice__Russia__20_November_2026.pdf",
-    "tags": [
-      "UK: Russia"
-    ],
-    "primarySourceUrl": "https://assets.publishing.service.gov.uk/media/6b00141ce715e1cb9d5d5070/Sanctions_Notice__Russia__20_November_2026.pdf"
-  },
-  {
     "id": "sanctionsexpert-433-president-determines-syria-eligible-to-receive-military-assistance-and-defense-articles",
     "date": "2026-11-20",
     "agency": "The White House",
@@ -867,6 +862,23 @@ window.SOURCE_INDEX = [
     "sourceUrl": "https://public-inspection.federalregister.gov/2026-24498.pdf#page=1",
     "tags": [],
     "primarySourceUrl": "https://public-inspection.federalregister.gov/2026-24498.pdf#page=1"
+  },
+  {
+    "id": "sanctionsexpert-389-uk-revokes-lng-soars-shipping-sanctions-specification",
+    "date": "2026-11-20",
+    "agency": "OFSI",
+    "jurisdiction": "United Kingdom",
+    "actionType": "Removal",
+    "name": "UK Revokes LNG SOARS Shipping Sanctions Specification",
+    "amountUsd": null,
+    "recordType": "Sanctions Expert feed brief",
+    "codingStatus": "Third-party feed index; official-source review needed",
+    "sourceTitle": "UK Revokes LNG SOARS Shipping Sanctions Specification",
+    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b00141ce715e1cb9d5d5070/Sanctions_Notice__Russia__20_November_2026.pdf",
+    "tags": [
+      "UK: Russia"
+    ],
+    "primarySourceUrl": "https://assets.publishing.service.gov.uk/media/6b00141ce715e1cb9d5d5070/Sanctions_Notice__Russia__20_November_2026.pdf"
   },
   {
     "id": "sanctionsexpert-390-doj-charges-georgia-man-with-international-money-laundering-and-evidence-destruction-tied-to-isis",
